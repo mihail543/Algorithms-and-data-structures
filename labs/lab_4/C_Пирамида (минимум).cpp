@@ -11,7 +11,7 @@ void my_swap(int &a, int &b) {
 
 class MinHeap {
 private:
-    int heap[200005];
+    int heap[200001];
     int size;
 
     void sift_up(int i) {
