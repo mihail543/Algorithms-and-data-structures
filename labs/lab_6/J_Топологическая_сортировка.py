@@ -7,15 +7,15 @@ for _ in range(m):
 
 arr = list(map(int, input().split()))
 
-color = [0] * (n + 1)
+visited = [0] * (n + 1)
 
 f = True
 for u in arr:
     for v in graph[u]:
-        if color[v] == 1:
+        if visited[v] == 1:
             f = False
             break
-    color[u] = 1
+    visited[u] = 1
 
 if f:
     print("YES")
